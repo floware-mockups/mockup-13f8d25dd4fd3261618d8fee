@@ -1,0 +1,295 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, quantità e stato di conservazione, con viste per categoria e interventi da programmare.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "inventario",
+      "title": "Inventario",
+      "description": "Panoramica degli arredi presenti nelle aule della scuola immaginaria Lumo.",
+      "metrics": [
+        {
+          "label": "Arredi censiti",
+          "value": "48"
+        },
+        {
+          "label": "Aule coinvolte",
+          "value": "8"
+        },
+        {
+          "label": "In buono stato",
+          "value": "32"
+        },
+        {
+          "label": "Da verificare",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Arredo",
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "AR-052-01",
+          "Banco singolo",
+          "Aula Lume",
+          "Banchi",
+          "18",
+          "Buono"
+        ],
+        [
+          "AR-052-02",
+          "Sedia impilabile",
+          "Aula Lume",
+          "Sedute",
+          "20",
+          "Buono"
+        ],
+        [
+          "AR-052-03",
+          "Armadio basso",
+          "Aula Nubi",
+          "Contenitori",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "AR-052-04",
+          "Tavolo docente",
+          "Aula Nubi",
+          "Tavoli",
+          "1",
+          "Buono"
+        ],
+        [
+          "AR-052-05",
+          "Libreria modulare",
+          "Aula Vela",
+          "Contenitori",
+          "3",
+          "Da riparare"
+        ],
+        [
+          "AR-052-06",
+          "Banco doppio",
+          "Aula Vela",
+          "Banchi",
+          "10",
+          "Buono"
+        ],
+        [
+          "AR-052-07",
+          "Sedia con braccioli",
+          "Aula Brina",
+          "Sedute",
+          "16",
+          "Da sostituire"
+        ],
+        [
+          "AR-052-08",
+          "Lavagna mobile",
+          "Aula Brina",
+          "Supporti didattici",
+          "1",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Arredo",
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "categorie",
+      "title": "Categorie di arredo",
+      "description": "Raggruppamento degli arredi per tipologia e collocazione nelle aule.",
+      "metrics": [
+        {
+          "label": "Categorie",
+          "value": "5"
+        },
+        {
+          "label": "Pezzi registrati",
+          "value": "71"
+        },
+        {
+          "label": "Categorie in buono stato",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Arredo rappresentativo",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Banchi",
+          "Banco singolo",
+          "Aula Lume",
+          "18",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Sedia impilabile",
+          "Aula Lume",
+          "20",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Armadio basso",
+          "Aula Nubi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Tavoli",
+          "Tavolo docente",
+          "Aula Nubi",
+          "1",
+          "Buono"
+        ],
+        [
+          "Supporti didattici",
+          "Lavagna mobile",
+          "Aula Brina",
+          "1",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Libreria modulare",
+          "Aula Vela",
+          "3",
+          "Da riparare"
+        ],
+        [
+          "Banchi",
+          "Banco doppio",
+          "Aula Vela",
+          "10",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Sedia con braccioli",
+          "Aula Brina",
+          "16",
+          "Da sostituire"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Arredo rappresentativo",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "stato-conservazione",
+      "title": "Stato di conservazione",
+      "description": "Elenco degli elementi da controllare o per cui programmare una riparazione o sostituzione.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "6"
+        },
+        {
+          "label": "Da riparare",
+          "value": "4"
+        },
+        {
+          "label": "Da sostituire",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Arredo",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "AR-052-03",
+          "Armadio basso",
+          "Aula Nubi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "AR-052-05",
+          "Libreria modulare",
+          "Aula Vela",
+          "3",
+          "Da riparare"
+        ],
+        [
+          "AR-052-07",
+          "Sedia con braccioli",
+          "Aula Brina",
+          "16",
+          "Da sostituire"
+        ],
+        [
+          "AR-052-09",
+          "Banco singolo",
+          "Aula Sera",
+          "12",
+          "Da verificare"
+        ],
+        [
+          "AR-052-10",
+          "Sgabello laboratorio",
+          "Aula Fonte",
+          "4",
+          "Da riparare"
+        ],
+        [
+          "AR-052-11",
+          "Attaccapanni",
+          "Aula Rugiada",
+          "2",
+          "Da sostituire"
+        ],
+        [
+          "AR-052-12",
+          "Mobile archivio",
+          "Aula Alba",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "AR-052-13",
+          "Tavolo rettangolare",
+          "Aula Salice",
+          "2",
+          "Da riparare"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Arredo",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
